@@ -1,0 +1,8 @@
+{
+  "short_name": "ImpostorDJ",
+  "name": "El impostor DJ",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6b21a8",
+  "background_color": "#a78bfa"
+}
